@@ -1,0 +1,4 @@
+// Example TradingView alert message (set 'Webhook URL' to your /webhook endpoint)
+// In Pine, use: alert(json.stringify({passphrase: 'your_tradingview_secret', symbol: syminfo.tickerid, side: strategy.position_size > 0 ? 'BUY' : 'SELL', quantity: 0.001, type:'MARKET'}), alert.freq_once_per_bar)
+
+{"passphrase":"your_tradingview_secret","symbol":"BTCUSDT","side":"BUY","quantity":0.001,"type":"MARKET"}
